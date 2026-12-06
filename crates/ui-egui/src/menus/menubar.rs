@@ -195,6 +195,7 @@ const LAYOUT: &[(&str, &[&str])] = &[
             "app.copyPhoto",
             "app.exportPrevious",
             "@Export with Preset",
+            "@Share",
             "---",
             "dialog.print",
             "dialog.contactSheet",

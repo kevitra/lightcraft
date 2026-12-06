@@ -49,6 +49,7 @@ mod filmstrip;
 mod filmstrip_drag;
 mod filmstrip_height;
 mod find_similar;
+mod flickr;
 mod focus_point;
 mod folder_drop;
 mod fullscreen_cursor;
