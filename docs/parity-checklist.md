@@ -62,10 +62,10 @@ every PR would edit and conflict on. A row marked ✅ that is wrong or incomplet
 | X. Cross-cutting behaviours (BEHAV) | 22 | 8 | 1 | 1 | 7/8 (88%) | 7/10 (70%) |
 | Y. Menus | 88 | 2 | 3 | 8 | 46/47 (98%) | 23/23 (100%) |
 | Z. Keyboard shortcuts (desktop) | 77 | 5 | 2 | 1 | 49/52 (94%) | 24/26 (92%) |
-| Lightroom Classic extras | 45 | 26 | 17 | 8 | — | 24/27 (89%) |
-| **Total** | 425 | 78 | 50 | 35 | 190/203 (94%) | 147/163 (90%) |
+| Lightroom Classic extras | 45 | 27 | 16 | 8 | — | 24/27 (89%) |
+| **Total** | 425 | 79 | 49 | 35 | 190/203 (94%) | 147/163 (90%) |
 
-Weighted completion (✅ = 1, 🟡 = ½, 🚫 left out): **83.9%** of 553 in-scope rows — P0 96.8% of 203 · P1 94.2% of 163 · P2 60.8% of 186.
+Weighted completion (✅ = 1, 🟡 = ½, 🚫 left out): **84.0%** of 553 in-scope rows — P0 96.8% of 203 · P1 94.2% of 163 · P2 61.0% of 186.
 
 Headless ([RFC-0052](https://github.com/storytold/craft-contrib/blob/main/rfcs/0052-headless-reach.md), computed from the `cmd:` references): **202 yes**, 0 no (window 0, os 0, engine-gap 0), 0 partial, 386 unknown of 588 rows.
 <!-- /parity:summary -->
